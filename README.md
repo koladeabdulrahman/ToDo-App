@@ -1,2 +1,3 @@
 # ToDo-App
 JavaScript To Do App
+This project is a fully functional Todo App built with HTML5, CSS3, and modern JavaScript (ES6+), demonstrating data persistence using localStorage for storing and retrieving task arrays. It features modular code with reusable functions for adding, updating, deleting, and rendering tasks dynamically via array methods like map and findIndex, ensuring scalable architecture and code readability. Event listeners handle form submissions, button clicks for editing/deleting, and confirmation dialogs for unsaved changes, while state is managed through global variables and objects. CSS incorporates variables, flexbox for layout, and media queries for responsive design, optimizing performance and cross-browser compatibility.
